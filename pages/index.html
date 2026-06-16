@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Professional Design</title>
+  <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Task<span>Flow</span></div>
+    <div class="nav-actions">
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="#" data-modal-target="loginModal" class="btn btn-primary">Login</a>
+      </div>
+      <button class="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+      <button class="hamburger" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <h1>Build Something <span>Amazing</span></h1>
+    <p>We provide top-tier, highly responsive solutions to help your business grow and scale effortlessly in the digital
+      world.</p>
+    <div class="hero-btns">
+      <a href="services.html" class="btn btn-primary">Get Started</a>
+      <a href="about.html" class="btn btn-outline">Learn More</a>
+    </div>
+  </main>
+
+  <section class="container">
+    <div class="section-header">
+      <span class="badge">Why Us</span>
+      <h2>Built for the Modern Web</h2>
+      <p>We don't just build websites; we build scalable digital ecosystems.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card service-card">
+        <div class="icon-box">⚡</div>
+        <h3>Lightning Fast</h3>
+        <p>Optimized for speed and performance, ensuring your users never have to wait.</p>
+      </div>
+
+      <div class="card service-card">
+        <div class="icon-box">🛡️</div>
+        <h3>Secure by Default</h3>
+        <p>Enterprise-grade security practices baked into every line of code we write.</p>
+      </div>
+
+      <div class="card service-card">
+        <div class="icon-box">💡</div>
+        <h3>Scalable Solutions</h3>
+        <p>Architecture that grows alongside your business, from startup to enterprise.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="logo" style="color: var(--white); margin-bottom: 8px;">Task<span>Flow</span></div>
+    <p>&copy; 2026 TaskFlow Inc. All rights reserved.</p>
+    <button id="locate-btn" class="btn btn-outline" style="border-color: var(--teal); color: var(--teal); margin-top: 16px;">Locate Me</button>
+    <div style="margin-top: 8px;"><span id="location-badge" class="footer-badge" style="display: none;"></span></div>
+  </footer>
+
+  <!-- Modal for Login -->
+  <dialog id="loginModal" class="modal">
+    <button class="modal-close" data-modal-close>&times;</button>
+    <div class="modal-content">
+      <div style="text-align: center; margin-bottom: 24px;">
+        <h2 style="color: var(--teal);">Welcome Back</h2>
+        <p>Sign in to your account.</p>
+      </div>
+      <form>
+        <div class="form-group">
+          <label for="modal-email">Email</label>
+          <input type="email" id="modal-email" placeholder="you@company.com">
+        </div>
+        <div class="form-group">
+          <label for="modal-password">Password</label>
+          <input type="password" id="modal-password" placeholder="••••••••">
+        </div>
+        <button type="button" class="btn btn-primary" style="width: 100%;">Sign In</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Chatbot UI -->
+  <button id="chatbot-toggle" class="chatbot-toggle">💬</button>
+  <div id="chatbot-container" class="chatbot">
+    <div class="chatbot-header">
+      Live Chat
+      <button id="chatbot-close" class="chatbot-close">&times;</button>
+    </div>
+    <div id="chatbot-messages" class="chatbot-messages"></div>
+    <div class="chatbot-input">
+      <input type="text" id="chatbot-input" placeholder="Type a message...">
+      <button id="chatbot-send">➤</button>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+
+</html>
